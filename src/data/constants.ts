@@ -46,8 +46,8 @@ export const coordinaciones = [
 ]
   
 export const consejeriaSuperior = [
-  { name: 'Exy Garay', role: 'Consejera Superior', area: '', photo: '/assets/exy_garay.JPG' },
-  { name: 'Dora Garate', role: 'Sub Consejera Superior', area: '', photo: '/assets/dora_garate.JPG' },
+  { name: 'Constanza Inostroza', role: 'Consejera Superior', area: '', photo: '/assets/.JPG' },
+  { name: 'Maya Chamorro', role: 'Sub Consejera Superior', area: '', photo: '/assets/.JPG' },
 ]
 
 export const summary = [
@@ -71,180 +71,180 @@ export const territories = [
   {
     name: 'Agronomía y Sistemas Naturales',
     centers: [
-      { name: 'Centro de Alumnos de Agronomía y Forestal UC (CAAIF)', president: 'Renata González' },
-      { name: 'Centro de Estudiantes Ingeniería en Recursos Naturales (CAIREN)', president: 'Francisca Besnier' },
+      { name: 'Centro de Alumnos de Agronomía y Forestal UC (CAAIF)', president: 'Catalina Ramírez' },
+      { name: 'Centro de Estudiantes Ingeniería en Recursos Naturales (CAIREN)', president: 'Julián Yáñez' },
     ],
-    counselors: [{ name: 'Josefina Silva-Paredes', movement: 'BUS-UC' }, { name: 'Benjamín Abumohor', movement: 'SDD' }],
+    counselors: [{ name: 'Kika Besnier', movement: 'BUS-UC' }, { name: 'Martín Swett', movement: 'MG' }],
   },
   {
     name: 'Ciencias Biológicas',
     centers: [
-      { name: 'Centro de Estudiantes de Ciencias Biológicas (CECB)', president: 'Fernando Morales' },
+      { name: 'Centro de Estudiantes de Ciencias Biológicas (CECB)', president: 'Esperanza Gárate' },
     ],
-    counselors: [{ name: 'Martina Devaud', movement: 'BUS-UC' }],
+    counselors: [{ name: 'Martina Venegas', movement: 'JJCC-UC' }],
   },
   {
     name: 'Ciencias de la Salud',
     centers: [
-      { name: 'Centro de Estudiantes de Fonoaudiología (CEFo)', president: 'Almendra Menéndez' },
-      { name: 'Centro de Estudiantes Kineseología (CEK)', president: 'Catalina Bennewitz' },
-      { name: 'Centro de Estudiantes Medicina Veterinaria (CEMVET)', president: 'Dominga Silva' },
-      { name: 'Centro de Estudiantes de Nutrición (CENUD)', president: 'Francisca Sanhueza' },
-      { name: 'Centro de Estudiantes de Terapia Ocupacional (CETO)', president: 'Daniella Miño' },
+      { name: 'Centro de Estudiantes de Fonoaudiología (CEFo)', president: 'Belén Fica' },
+      { name: 'Centro de Estudiantes Kineseología (CEK)', president: '' },
+      { name: 'Centro de Estudiantes Medicina Veterinaria (CEMVET)', president: 'Valentina León' },
+      { name: 'Centro de Estudiantes de Nutrición (CENUD)', president: '' },
+      { name: 'Centro de Estudiantes de Terapia Ocupacional (CETO)', president: 'Valentina Garrido' },
     ],
-    counselors: [{ name: 'Francisco Provoste', movement: 'NAU!' }, { name: 'Isidora Auger', movement: 'SURG' }, { name: 'Florencia Díaz', movement: 'SDD' }],
+    counselors: [{ name: 'Juan Reveco', movement: 'NAU!' }, { name: 'Lucas Donoso', movement: 'SURG' }, { name: 'Isidora Langevin', movement: 'SDD' }],
   },
   {
     name: 'Ciencias Exactas',
     centers: [
-      { name: 'Licenciatura en Ingeniería en Ciencia de Datos', president: '(Vacante)' },
-      { name: 'Centro de Estudiantes Facultad de Física (CEFF)', president: 'Exequiel Manríques' },
+      { name: 'Licenciatura en Ingeniería en Ciencia de Datos', president: 'Joaquín Ortúzar' },
+      { name: 'Centro de Estudiantes Facultad de Física (CEFF)', president: 'Ishtar Madrid' },
       { name: 'Centro de Estudiantes Facultad de Matemáticas (CEFMAT)', president: '' },
     ],
-    counselors: [{ name: 'Joaquín Honores', movement: 'SURG' }, { name: 'Daniel Guevara', movement: 'JJCC-UC' }],
+    counselors: [{ name: 'Bastián Núñez', movement: 'FA-UC' }, { name: 'Guillermo Cea', movement: 'IND' }],
   },
   {
     name: 'College',
     centers: [
-      { name: 'Centro de Estudiantes de College (CECO)', president: 'Tomás Cádiz' },
+      { name: 'Centro de Estudiantes de College (CECO)', president: 'Gabriel Jofré' },
     ],
-    counselors: [{ name: 'Emiliano Vergara', movement: 'MG' }, { name: 'Fernanda de la Barra', movement: 'NAU!' }, { name: 'Consuelo Radrigán', movement: 'SDD' }],
+    counselors: [{ name: 'Enrique Hrdalo', movement: 'MG' }, { name: 'Matías Ocaranza', movement: 'FA-UC' }, { name: 'Sofía Moraga', movement: 'NAU!' }],
   },
   {
     name: 'Comunicaciones',
     centers: [
-      { name: 'Centro de Estudiantes de Comunicaciones (CECOM)', president: 'Paulina Soto' },
+      { name: 'Centro de Estudiantes de Comunicaciones (CECOM)', president: 'Fabián Ponce' },
     ],
-    counselors: [{ name: 'Juan Gutiérrez', movement: 'NAU!' }],
+    counselors: [{ name: 'Victoria Muñoz', movement: 'NAU!' }],
   },
   {
     name: 'Construcción Civil',
     centers: [
-      { name: 'Centro de Estudiantes Construcción Civil (CECC)', president: 'Juan Quintana' },
+      { name: 'Centro de Estudiantes Construcción Civil (CECC)', president: 'Juan Quintana (2026)' },
     ],
-    counselors: [{ name: 'Pablo Suazo', movement: 'MG' }],
+    counselors: [{ name: 'Emilia Labrín', movement: 'NAU!' }],
   },
   {
     name: 'Derecho',
     centers: [
-      { name: 'Centro de Alumnos de Derecho (CADE)', president: 'Clara Solervicens' },
+      { name: 'Centro de Alumnos de Derecho (CADE)', president: 'Fernando Ramírez' },
     ],
-    counselors: [{ name: 'Hugo Herrera', movement: 'SDD' }, { name: 'Vicente Laso', movement: 'MG' }, { name: 'Simón Díaz', movement: 'AVZ' }],
+    counselors: [{ name: 'Agustín Jiménez', movement: 'MG' }, { name: 'Josefa Yacometti', movement: 'AVZ' }, { name: 'Josefina Movillo', movement: 'NAU!' }],
   },
   {
     name: 'Educación',
     centers: [
-      { name: 'Centro de Estudiantes de Pedagogía General Básica (CEPe)', president: 'Martín Vásquez' },
-      { name: 'Centros de Estudiantes de Pedagogía en Educación Media y PFP (CEPEM)', president: 'Cristóbal Santander' },
-      { name: 'Centro de Estudiantes de Pedagogía en Educación Parvularia (CEPEP)', president: 'Constanza Rojas' },
-      { name: 'Pedagogía en Educación Especial', president: '' },
-      { name: 'Centro de estudiantes de Pedagogía en Educación Fisica y Salud (CEEFI)', president: 'Florencia González' },
-      { name: 'Centro de Estudiantes de Pedagogía en Inglés (CEPI)', president: 'Ariel Díaz' },
+      { name: 'Centro de Estudiantes de Pedagogía General Básica (CEPe)', president: 'Mariana Lazo' },
+      { name: 'Centros de Estudiantes de Pedagogía en Educación Media y PFP (CEPEM)', president: '' },
+      { name: 'Centro de Estudiantes de Pedagogía en Educación Parvularia (CEPEP)', president: 'Liss Zamorano' },
+      { name: 'Pedagogía en Educación Especial', president: 'Kata Sanhueza' },
+      { name: 'Centro de estudiantes de Pedagogía en Educación Fisica y Salud (CEEFI)', president: 'Breiscy Jiménez' },
+      { name: 'Centro de Estudiantes de Pedagogía en Inglés (CEPI)', president: 'Fernanda Courdier' },
     ],
-    counselors: [{ name: 'Ignacia Castillo', movement: 'FA-UC' }, { name: 'Eva Glasinovic', movement: 'NAU!' }, { name: 'Valeria del Castillo', movement: 'IND' }],
+    counselors: [{ name: 'Martín Vásquez', movement: 'FA-UC' }, { name: 'Camila Olvia', movement: 'BUS-UC' }, { name: 'Magda Vidal', movement: 'NAU!' }],
   },
   {
     name: 'Enfermería',
     centers: [
-      { name: 'Centro de Alumnos de Enfermería y Obstetricia (CAEO)', president: '' },
+      { name: 'Centro de Alumnos de Enfermería y Obstetricia (CAEO)', president: 'Catalina Piña' },
     ],
-    counselors: [{ name: 'Josefina Wünkhaus', movement: 'SDD' }],
+    counselors: [{ name: 'Santiago Foix', movement: 'NAU!' }],
   },
   {
     name: 'Gobierno',
     centers: [
-      { name: 'Centro de Estudiantes de Administración Pública (CEAPUC)', president: 'Martín Aedo' },
+      { name: 'Centro de Estudiantes de Administración Pública (CEAPUC)', president: 'Antonia Llanos' },
     ],
-    counselors: [{ name: 'Pedro Couchot', movement: 'FA-UC' }],
+    counselors: [{ name: 'Valentina López', movement: 'SURG' }],
   },
   {
     name: 'Humanidades',
     centers: [
-      { name: 'Centro de Estudiantes Ciencia Política (CECIP)', president: 'Valentina Figueroa' },
-      { name: 'Centro de Estudiantes de Filosofía (CEF)', president: 'Benjamín Novoa' },
-      { name: 'Centro de Estudiantes Geografía (CEG)', president: 'Sofía Durán' },
-      { name: 'Centro de Estudiantes Historia (CEHi)', president: 'Monserrat Chandía' },
-      { name: 'Centro de Estudiantes de Letras (CEL)', president: 'María Ignacia Hernández' },
+      { name: 'Centro de Estudiantes Ciencia Política (CECIP)', president: 'Felipa Galaz' },
+      { name: 'Centro de Estudiantes de Filosofía (CEF)', president: 'Maximiliano Ávila' },
+      { name: 'Centro de Estudiantes Geografía (CEG)', president: 'Beatriz Cifuentes' },
+      { name: 'Centro de Estudiantes Historia (CEHi)', president: 'Rosario "Rous"' },
+      { name: 'Centro de Estudiantes de Letras (CEL)', president: 'Rachel Llajaruna' },
     ],
-    counselors: [{ name: 'Laura Ortega', movement: 'BUS-UC' }, { name: 'Josué Medina', movement: 'NAU!' }],
+    counselors: [{ name: 'Valentina Figueroa', movement: 'SURG' }, { name: 'Javiera Huerta', movement: 'FA-UC' }],
   },
   {
     name: 'Ingeniería Civil',
     centers: [
-      { name: 'Centro Alumnos Ingeniería (CAI)', president: 'Matilda Torres' },
+      { name: 'Centro Alumnos Ingeniería (CAI)', president: 'Gabriel Figueroa' },
     ],
-    counselors: [{ name: 'Valentina Gaete', movement: 'NAU!' }, { name: 'Teresita Ríos', movement: 'SDD' }, { name: 'Diego Inostroza', movement: 'NAU!' }, { name: 'Raimundo Santuber', movement: 'MG' }, { name: 'Juan Ignacio León', movement: 'SDD' }],
+    counselors: [{ name: 'Gabriel Vilugrón', movement: 'NAU!' }, { name: 'Victoria Trejo', movement: 'NAU!' }, { name: 'Tomás Vásquez', movement: 'SDD' }, { name: 'Carlos Abogabir', movement: 'MG' }, { name: 'Antonia Ríos', movement: 'MG' }],
   },
   {
     name: 'Ingeniería Comercial',
     centers: [
-      { name: 'Centro de Alumnos Administración y Economía (CAAE)', president: 'María José Orellana' },
+      { name: 'Centro de Alumnos Administración y Economía (CAAE)', president: 'León Guzmán' },
     ],
-    counselors: [{ name: 'Diego Domeyko', movement: 'SDD' }, { name: 'Matías Kottmann', movement: 'MG' }, { name: 'Rodrigo Olalde', movement: 'AVZ' }],
+    counselors: [{ name: 'Luciano Semprevivo', movement: 'AVZ' }, { name: 'Fernando Chahuán', movement: 'SDD' }, { name: 'Florencia Inglesi', movement: 'MG' }],
   },
   {
     name: 'Lo Contador',
     centers: [
-      { name: 'Centro de Estudiantes Arquitectura (CEARQ)', president: 'Montserrat Cabrera' },
-      { name: 'Centro de Estudiantes Diseño (CED)', president: 'Mili Martinez' },
-      { name: 'Estudios Urbanos', president: '' },
+      { name: 'Centro de Estudiantes Arquitectura (CEARQ)', president: 'Antonia Rioseco' },
+      { name: 'Centro de Estudiantes Diseño (CED)', president: 'Jeve Bruna' },
+      { name: 'Estudios Urbanos', president: 'Emanuel Velasco' },
     ],
-    counselors: [{ name: 'Maksim Baeza', movement: 'JJCC-UC' }, { name: 'Anita Díaz', movement: 'NAU!' }, { name: 'Martina Atala', movement: 'NAU!' }],
+    counselors: [{ name: 'Ant Labra', movement: 'JJCC-UC' }, { name: 'Jo Leiva', movement: 'NAU!' }, { name: 'Florencia Villalón', movement: 'IND-FA-UC' }],
   },
   {
     name: 'Medicina',
     centers: [
-      { name: 'Centro Estudiantes Medicina (CEMUC)', president: 'Rodrigo Cañas' },
+      { name: 'Centro Estudiantes Medicina (CEMUC)', president: 'León Rodríguez' },
     ],
-    counselors: [{ name: 'Amanda Gil', movement: 'NAU!' }],
+    counselors: [{ name: 'Valentina López', movement: 'NAU!' }],
   },
   {
     name: 'Odontología',
     centers: [
-      { name: 'Centro de Estudiantes Odontología (CEO)', president: 'Magdalena Osorio' },
+      { name: 'Centro de Estudiantes Odontología (CEO)', president: 'Nitay Espinoza' },
     ],
-    counselors: [{ name: 'Isidora Lepe', movement: 'AVZ' }],
+    counselors: [{ name: 'Martina Berríos', movement: 'NAU!' }],
   },
   {
     name: 'Oriente',
     centers: [
-      { name: 'Centro de Estudiantes Actuación (CETRA)', president: 'Martina Sanhueza' },
-      { name: 'Centro de Estudiantes de la Escuela de Arte (CEEARTE)', president: 'Matías Duarte' },
-      { name: 'Centro de Estudiantes de Estética (CEEST)', president: 'Maximiliano Mendoza' },
-      { name: 'Centro de Estudiantes de Música (CEEM)', president: 'Florencia Vergara' },
+      { name: 'Centro de Estudiantes Actuación (CETRA)', president: 'Milena' },
+      { name: 'Centro de Estudiantes de la Escuela de Arte (CEEARTE)', president: '' },
+      { name: 'Centro de Estudiantes de Estética (CEEST)', president: 'Max Mendoza' },
+      { name: 'Centro de Estudiantes de Música (CEEM)', president: 'Emilia Taboada' },
     ],
-    counselors: [{ name: 'Dari Benavides', movement: 'JJCC-UC' }],
+    counselors: [{ name: 'Martina Bustos', movement: 'JJCC-UC' }],
   },
   {
     name: 'Psicología',
     centers: [
-      { name: 'Centro de Estudiantes de Psicología (CEPs)', president: 'Magdalena Kegevic' },
+      { name: 'Centro de Estudiantes de Psicología (CEPs)', president: 'Catalina Baginsky' },
     ],
-    counselors: [{ name: 'Agustín Barrera', movement: 'NAU!' }],
+    counselors: [{ name: 'Natalia González', movement: 'NAU!' }],
   },
   {
     name: 'Química',
     centers: [
-      { name: 'Centro de Estudiantes de Química y de Farmacia (CEQUIF)', president: 'Emilio Toloza' },
+      { name: 'Centro de Estudiantes de Química y de Farmacia (CEQUIF)', president: 'Cristóbal De La Jara' },
     ],
-    counselors: [{ name: 'Benjamín Méndez', movement: 'SURG' }],
+    counselors: [{ name: 'Luis Lobos', movement: 'SURG' }],
   },
   {
     name: 'Sociales y Teología',
     centers: [
-      { name: 'Centro de Estudiantes Antropología y Arqueología (CEANARQ)', president: 'Constanza De la Fuente' },
-      { name: 'Centro de Estudiantes de Sociología (CESO)', president: 'Camila Arancibia' },
-      { name: 'Centro de Estudiantes de Teología (CET)', president: 'Vicente Lermanda' },
-      { name: 'Centro de Estudiantes de Trabajo Social (CETS)', president: 'Ágata Ruz' },
+      { name: 'Centro de Estudiantes Antropología y Arqueología (CEANARQ)', president: 'Matilde Concha' },
+      { name: 'Centro de Estudiantes de Sociología (CESO)', president: 'Diego Gálvez' },
+      { name: 'Centro de Estudiantes de Teología (CET)', president: 'Samuel Mansilla' },
+      { name: 'Centro de Estudiantes de Trabajo Social (CETS)', president: 'Camila Banderas' },
     ],
-    counselors: [{ name: 'José Manuel Miranda', movement: 'BUS-UC' }, { name: 'Monserrat González', movement: 'JJCC-UC' }],
+    counselors: [{ name: 'Violeta Devotto', movement: 'IND-NAU!' }, { name: 'Martina Rojas', movement: 'FA-UC' }],
   },
   {
     name: 'Villarrica',
     centers: [
-      { name: 'Centro de Estudiantes Villarrica (CEV)', president: 'Emily Díaz' },
+      { name: 'Centro de Estudiantes Villarrica (CEV)', president: 'Catalina Dinamarca' },
     ],
-    counselors: [{ name: 'Florencia Mella', movement: 'FA-UC' }],
+    counselors: [{ name: 'Elías Fuentes', movement: 'SURG' }],
   },
 ]
 
