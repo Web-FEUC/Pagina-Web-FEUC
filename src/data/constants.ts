@@ -32,6 +32,7 @@ export const directiva = [
   { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.jpg' },
   { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.jpg' },
 ]
+
 export const coordinaciones = [ 
   { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/camila_ortiz.jpg' }, // Foto pendiente
   { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas2.jpg' },
