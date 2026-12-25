@@ -6,7 +6,7 @@ export default function Directiva() {
     <section className="py-8 md:py-12">
       <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Directiva FEUC 2026</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Directiva FEUC 2027</p>
           <h2 className="text-xl md:text-2xl font-semibold text-ink">Directiva FEUC</h2>
           <p className="text-sm text-slate-600">Representación electa por votación universal de estudiantes.</p>
         </div>
