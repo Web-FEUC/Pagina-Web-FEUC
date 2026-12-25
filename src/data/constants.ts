@@ -273,6 +273,6 @@ export const offices = [
   { campus: 'San Joaquín', location: 'Patio de Sociales' },
   { campus: 'Lo Contador', location: 'Patio de los Naranjos' },
   { campus: 'Oriente', location: 'A un costado del Patio Central' },
-  { campus: 'Villarrica', location: 'Hablar con tu CT o CEV' },
+  { campus: 'Villarrica', location: 'Hablar con nuestra Coordinadora Christell Flores, tu CT o CEV' },
 ]
 
