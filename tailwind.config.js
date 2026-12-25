@@ -10,7 +10,7 @@ export default {
         sans: ['Outfit', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       colors: {
-        primary: '#8DE09C',
+        primary: '#4BCAAD',
         secondary: '#053333',
         accent: '#FCC216',
         coral: '#E5562A',
