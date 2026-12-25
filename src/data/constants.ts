@@ -32,14 +32,14 @@ export const directiva = [
   { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.jpg' },
   { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.jpg' },
   { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/camila_ortiz.jpg' }, // Foto pendiente
-  { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas.jpg' },
+  { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas2.jpg' },
   { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/benjamin_urra.jpg' },
   { name: 'Juanan Gutiérrez', role: 'Coordinación General', area: '', photo: '/assets/juan_gutierrez.jpg' },
-  { name: 'Nuny Passache', role: 'Coordinación General', area: '', photo: '/assets/nuny_passache.jpg' },
+  { name: 'Nuny Passache', role: 'Coordinación General', area: '', photo: '/assets/nuny_passache2.jpg' },
   { name: 'Manuel Osses', role: 'Coordinación General', area: '', photo: '/assets/manuel_osses.jpg' },
-  { name: 'Toto Etcheverry', role: 'Coordinación General', area: '', photo: '/assets/toto_etcheverry.jpg' },
-  { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/christell_flores.jpg' },
-  { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/diego_marquez.jpg' },
+  { name: 'Toto Etcheverry', role: 'Coordinación General', area: '', photo: '/assets/toto_etcheverry2.jpg' },
+  { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/diego_marquez2.jpg' },
 ]
 
 export const consejeriaSuperior = [
