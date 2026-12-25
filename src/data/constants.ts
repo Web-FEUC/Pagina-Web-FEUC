@@ -31,14 +31,15 @@ export const directiva = [
   { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego_inostroza.JPG' },
   { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.JPG' },
   { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.JPG' },
-  { name: 'Maite Etchegaray', role: 'Coordinadora General', area: '', photo: '/assets/maite_etchegaray.jpg' }, // Foto pendiente
-  { name: 'Gabriel Cáceres', role: 'Coordinador General', area: '', photo: '/assets/gabriel_cáceres.jpg' },
-  { name: 'Javier Castro', role: 'Coordinador General', area: '', photo: '/assets/javier_castro.jpg' },
-  { name: 'Blanca Yaconi', role: 'Coordinadora General', area: '', photo: '/assets/blanca_yaconi.jpg' },
-  { name: 'Trini Farías', role: 'Coordinadora General', area: '', photo: '/assets/trinidad_farías.jpg' },
-  { name: 'Gabriel Nahuelcoy', role: 'Coordinador General', area: '', photo: '/assets/gabriel_nahuelcoy.jpg' },
-  { name: 'Lucas Ituarte', role: 'Coordinador General', area: '', photo: '/assets/lucas_ituarte.jpg' },
-  { name: 'Valentina Saldaña', role: 'Coordinadora General', area: '', photo: '/assets/valentina_saldana.jpg' },
+  { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/.jpg' }, // Foto pendiente
+  { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Juanan Gutiérrez', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Nuny Passache', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Manuel Osses', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Toto Etcheverry', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
 ]
 
 export const consejeriaSuperior = [
