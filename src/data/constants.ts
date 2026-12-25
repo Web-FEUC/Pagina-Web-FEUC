@@ -257,14 +257,14 @@ export const movements = [
 ]
 
 export const consejoEjecutivo = [
-  { movement: 'Nueva Acción Universitaria (NAU!)', count: 11, color: '#22c55e', logo: '/assets/nau.jpg' }, // verde
-  { movement: 'Solidaridad (SDD)', count: 8, color: '#ef4444', logo: '/assets/solidaridad.jpg' }, // rojo
-  { movement: 'Movimiento Gremial (MG)', count: 5, color: '#f97316', logo: '/assets/movimiento_gremial.jpg' }, // naranja
-  { movement: 'Brigada Universitaria Socialista UC (BUS-UC)', count: 4, color: '#991b1b', logo: '/assets/bus.jpg' }, // rojo oscuro
-  { movement: 'Juventudes Comunistas UC (JJCC-UC)', count: 4, color: '#1e40af', logo: '/assets/jjcc.jpg' }, // azul oscuro
-  { movement: 'Avanzar (AVZ)', count: 3, color: '#3b82f6', logo: '/assets/avanzar.jpg' }, // azul claro
-  { movement: 'Frente Amplio UC (FA-UC)', count: 3, color: '#3b82f6', logo: '/assets/frente_amplio.jpg' }, // azul claro
-  { movement: 'Surgencia (SURG)', count: 3, color: '#a855f7', logo: '/assets/surgencia.jpg' }, // morado
+  { movement: 'Nueva Acción Universitaria (NAU!)', count: 14, color: '#22c55e', logo: '/assets/nau.jpg' }, // verde
+  { movement: 'Frente Amplio UC (FA-UC)', count: 6, color: '#3b82f6', logo: '/assets/frente_amplio.jpg' }, // azul claro
+  { movement: 'Movimiento Gremial (MG)', count: 6, color: '#f97316', logo: '/assets/movimiento_gremial.jpg' }, // naranja
+  { movement: 'Surgencia (SURG)', count: 5, color: '#a855f7', logo: '/assets/surgencia.jpg' }, // morado
+  { movement: 'Solidaridad (SDD)', count: 3, color: '#ef4444', logo: '/assets/solidaridad.jpg' }, // rojo
+  { movement: 'Juventudes Comunistas UC (JJCC-UC)', count: 3, color: '#1e40af', logo: '/assets/jjcc.jpg' }, // azul oscuro
+  { movement: 'Brigada Universitaria Socialista UC (BUS-UC)', count: 2, color: '#991b1b', logo: '/assets/bus.jpg' }, // rojo oscuro
+  { movement: 'Avanzar (AVZ)', count: 2, color: '#3b82f6', logo: '/assets/avanzar.jpg' }, // azul claro
   { movement: 'Independiente (IND)', count: 1, color: '#6b7280', logo: null }, // gris
 ]
 
