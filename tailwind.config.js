@@ -11,10 +11,10 @@ export default {
       },
       colors: {
         primary: '#4BCAAD',
-        secondary: '#053333',
+        secondary: '#192936',
         accent: '#FCC216',
-        coral: '#E5562A',
-        blue: '#0437EA',
+        coral: '#FE3E00',
+        blue: '#9750F8',
         ink: '#0F172A',
       },
       boxShadow: {
