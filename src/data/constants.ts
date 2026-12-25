@@ -27,19 +27,19 @@ export const events = [
 export const directiva = [
   { name: 'Florencia Yáñez', role: 'Presidencia', area: 'Derecho', photo: '/assets/florencia_yanez.jpg' },
   { name: 'Valentina Gaete', role: '1° Vicepresidencia', area: 'Ingeniería', photo: '/assets/valentina_truck_gaete.jpg' },
-  { name: 'Javier Castro', role: '2° Vicepresidencia', area: 'Comunicaciones', photo: '/assets/javier_castro2.jpg' },
+  { name: 'Javier Castro', role: '2° Vicepresidencia', area: 'Periodismo', photo: '/assets/javier_castro2.jpg' },
   { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego_inostroza.jpg' },
   { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.jpg' },
   { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.jpg' },
-  { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/.jpg' }, // Foto pendiente
-  { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Juanan Gutiérrez', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Nuny Passache', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Manuel Osses', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Toto Etcheverry', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
-  { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
+  { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/camila_ortiz.jpeg' }, // Foto pendiente
+  { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas.jpeg' },
+  { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/benjamin_urra.jpeg' },
+  { name: 'Juanan Gutiérrez', role: 'Coordinación General', area: '', photo: '/assets/juan_gutierrez.jpeg' },
+  { name: 'Nuny Passache', role: 'Coordinación General', area: '', photo: '/assets/nuny_passache.jpeg' },
+  { name: 'Manuel Osses', role: 'Coordinación General', area: '', photo: '/assets/manuel_osses.jpeg' },
+  { name: 'Toto Etcheverry', role: 'Coordinación General', area: '', photo: '/assets/toto_etcheverry.jpeg' },
+  { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/christell_flores.jpeg' },
+  { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/diego_marquez.jpeg' },
 ]
 
 export const consejeriaSuperior = [
