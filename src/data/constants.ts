@@ -6,7 +6,7 @@ export const navLinks = [
   { label: 'Cabildos', path: '/cabildos' },
   { label: 'Empleos', path: '/empleos' },
   { label: 'Presupuestos participativos', path: '/presupuestos-participativos' },
-  { label: 'Becas', path: '/becas-feuc-cs' },
+  //{ label: 'Becas', path: '/becas-feuc-cs' },
   { label: 'Representación', path: '/representacion' },
   { label: 'Archivo', path: '/archivo' },
   { label: 'Contacto', path: '/contacto' },
