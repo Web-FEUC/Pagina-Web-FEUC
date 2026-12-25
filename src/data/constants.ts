@@ -1,5 +1,5 @@
 export const navLinks = [
-  { label: 'Directiva', path: '/directiva' },
+  { label: 'Directiva', path: '/Equipo' },
   { label: 'Quiénes Somos', path: '/quienes-somos' },
   { label: 'Programa', path: '/programa' },
   { label: 'Transparencia', path: '/transparencia' },
