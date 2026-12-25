@@ -285,7 +285,7 @@ export default function Layout({ children }: LayoutProps) {
               </div>
             </div>
             <div className="border-t border-slate-200 pt-6 text-center text-xs text-slate-500">
-              <p>© 2026 Federación de Estudiantes Universidad Católica de Chile</p>
+              <p>© 2027 Federación de Estudiantes Universidad Católica de Chile</p>
             </div>
           </div>
         </footer>
