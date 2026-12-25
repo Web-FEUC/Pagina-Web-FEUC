@@ -55,7 +55,7 @@ export default function Home() {
       <section className="py-12">
         <div className="mb-6 flex items-center justify-between">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Directiva FEUC 2027</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Equipo FEUC 2027</p>
             <h2 className="text-2xl font-semibold text-ink">Directiva FEUC</h2>
             <p className="text-sm text-slate-600">Representación electa por votación universal de estudiantes.</p>
           </div>
