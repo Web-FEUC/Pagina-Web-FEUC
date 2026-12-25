@@ -31,6 +31,8 @@ export const directiva = [
   { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego_inostroza.jpg' },
   { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.jpg' },
   { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.jpg' },
+]
+export const coordinaciones = [ 
   { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/camila_ortiz.jpg' }, // Foto pendiente
   { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas2.jpg' },
   { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/benjamin_urra.jpg' },
@@ -41,7 +43,7 @@ export const directiva = [
   { name: 'Christell Flores', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
   { name: 'Diego Márquez', role: 'Coordinación General', area: '', photo: '/assets/diego_marquez2.jpg' },
 ]
-
+  
 export const consejeriaSuperior = [
   { name: 'Exy Garay', role: 'Consejera Superior', area: '', photo: '/assets/exy_garay.JPG' },
   { name: 'Dora Garate', role: 'Sub Consejera Superior', area: '', photo: '/assets/dora_garate.JPG' },
