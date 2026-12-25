@@ -26,11 +26,11 @@ export const events = [
 
 export const directiva = [
   { name: 'Florencia Yáñez', role: 'Presidencia', area: 'Derecho', photo: '/assets/florencia_yanez.jpg' },
-  { name: 'Valentina Gaete', role: '1° Vicepresidencia', area: 'Ingeniería', photo: '/assets/valentina_truck_gaete.JPG' },
-  { name: 'Javier Castro', role: '2° Vicepresidencia', area: 'Comunicaciones', photo: '/assets/javier_castro.JPG' },
-  { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego_inostroza.JPG' },
-  { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.JPG' },
-  { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.JPG' },
+  { name: 'Valentina Gaete', role: '1° Vicepresidencia', area: 'Ingeniería', photo: '/assets/valentina_truck_gaete.jpg' },
+  { name: 'Javier Castro', role: '2° Vicepresidencia', area: 'Comunicaciones', photo: '/assets/javier_castro.jpg' },
+  { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego_inostroza.jpg' },
+  { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia_serrano.jpg' },
+  { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina_atala.jpg' },
   { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/.jpg' }, // Foto pendiente
   { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
   { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/.jpg' },
