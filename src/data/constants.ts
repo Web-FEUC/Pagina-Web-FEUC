@@ -25,12 +25,12 @@ export const events = [
 ]
 
 export const directiva = [
-  { name: 'Martina Matus', role: 'Presidenta', area: 'College', photo: '/assets/martina_matus.JPG' },
-  { name: 'Juan Agüero', role: '1° Vicepresidente', area: 'Ingeniería', photo: '/assets/juan_aguero.JPG' },
-  { name: 'Elisa Horn', role: '2° Vicepresidenta', area: 'Psicología', photo: '/assets/elisa_horn.JPG' },
-  { name: 'Antonia Rebolledo', role: 'Secretaria General', area: 'Derecho', photo: '/assets/antonia_rebolledo.JPG' },
-  { name: 'Arantzazu Larraguibel', role: '1° Secretaria Ejecutiva', area: 'Diseño', photo: '/assets/zazu.JPG' },
-  { name: 'Ethiel Barrientos', role: '2° Secretaria Ejecutiva', area: 'Kinesiología', photo: '/assets/ethiel_barrientos.JPG' },
+  { name: 'Florencia Yáñez', role: 'Presidencia', area: 'Derecho', photo: '/assets/florencia yanez.JPG' },
+  { name: 'Valentina Gaete', role: '1° Vicepresidencia', area: 'Ingeniería', photo: '/assets/valentina truck gaete.JPG' },
+  { name: 'Javier Castro', role: '2° Vicepresidencia', area: 'Comunicaciones', photo: '/assets/javier castro.JPG' },
+  { name: 'Diego Inostroza', role: 'Secretaría General', area: 'Ingeniería', photo: '/assets/diego inostroza.JPG' },
+  { name: 'María Ignacia Serrano', role: '1° Secretaría Ejecutiva', area: 'Psicología', photo: '/assets/ignacia serrano.JPG' },
+  { name: 'Martina Atala', role: '2° Secretaría Ejecutiva', area: 'Arquitectura', photo: '/assets/martina atala.JPG' },
   { name: 'Maite Etchegaray', role: 'Coordinadora General', area: '', photo: '/assets/maite_etchegaray.jpg' }, // Foto pendiente
   { name: 'Gabriel Cáceres', role: 'Coordinador General', area: '', photo: '/assets/gabriel_cáceres.jpg' },
   { name: 'Javier Castro', role: 'Coordinador General', area: '', photo: '/assets/javier_castro.jpg' },
