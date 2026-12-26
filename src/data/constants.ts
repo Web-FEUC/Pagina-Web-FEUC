@@ -46,8 +46,8 @@ export const coordinaciones = [
 ]
   
 export const consejeriaSuperior = [
-  { name: 'Constanza Inostroza', role: 'Consejera Superior', area: '', photo: '/assets/.JPG' },
-  { name: 'Maya Chamorro', role: 'Sub Consejera Superior', area: '', photo: '/assets/.JPG' },
+  { name: 'Constanza Inostroza', role: 'Consejera Superior', area: '', photo: '/assets/coni_inostroza.png' },
+  { name: 'Maya Chamorro', role: 'Sub Consejera Superior', area: '', photo: '/assets/maya_chamorro.png' },
 ]
 
 export const summary = [
