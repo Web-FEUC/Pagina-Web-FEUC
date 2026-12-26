@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { directiva , coordinaciones } from '../data/constants'
 
 const beneficios = [
   {
