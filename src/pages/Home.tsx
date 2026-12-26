@@ -95,35 +95,6 @@ export default function Home() {
     </div>
   </div>
 </section>
-
-      <section className="py-12">
-        <div className="mb-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Beneficios FEUC</p>
-          <h2 className="text-2xl font-semibold text-ink">Beneficios y descuentos para estudiantes</h2>
-          <p className="mt-2 text-sm text-slate-600">
-            Accede a descuentos, becas y beneficios exclusivos para estudiantes UC.
-          </p>
-        </div>
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {beneficios.map((beneficio) => (
-            <a
-              key={beneficio.title}
-              href={beneficio.link}
-              target={beneficio.link.startsWith('http') ? '_blank' : undefined}
-              rel={beneficio.link.startsWith('http') ? 'noreferrer' : undefined}
-              className="group rounded-2xl bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-xl"
-            >
-              <div className="mb-4 text-4xl">{beneficio.icon}</div>
-              <h3 className="mb-2 text-lg font-semibold text-ink">{beneficio.title}</h3>
-              <p className="text-sm text-slate-600">{beneficio.description}</p>
-              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary group-hover:gap-3">
-                Ver más →
-              </span>
-            </a>
-          ))}
-        </div>
-      </section>
-    </>
   )
 }
 
