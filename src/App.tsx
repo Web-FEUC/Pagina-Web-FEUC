@@ -44,6 +44,10 @@ function App() {
         <Route path="/privacidad" element={<Privacidad />} />
       </Routes>
     </Layout>
+    <BrowserRouter>
+  <ScrollToTop />
+  {/* El resto de tu aplicación */}
+</BrowserRouter>
   )
 }
 
