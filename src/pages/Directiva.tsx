@@ -10,9 +10,6 @@ export default function Directiva() {
           <h2 className="text-xl md:text-2xl font-semibold text-ink">Directiva FEUC</h2>
           <p className="text-sm text-slate-600">Representación electa por votación universal de estudiantes.</p>
         </div>
-        <Link to="/representacion" className="text-sm font-semibold text-primary hover:underline whitespace-nowrap">
-          Ver representación completa
-        </Link>
       </div>
       <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3">
         {directiva.map((member) => (
