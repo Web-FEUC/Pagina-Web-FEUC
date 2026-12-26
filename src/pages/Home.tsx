@@ -47,7 +47,7 @@ export default function Home() {
     className="group block overflow-hidden rounded-3xl shadow-card transition hover:-translate-y-1 hover:shadow-xl"
   >
     <img
-      src="/assets/equipo_feuc.png"
+      src="/assets/equipo_2027.png"
       alt="Equipo FEUC 2027"
       className="h-auto max-h-[620px] w-full object-cover"
     />
