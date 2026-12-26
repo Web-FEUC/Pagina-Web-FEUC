@@ -2,22 +2,22 @@ import { Link } from 'react-router-dom'
 
 const beneficios = [
   //{
-    title: 'Descuento Flixbus',
-    description: 'Descuentos especiales para estudiantes UC en viajes en bus.',
-    link: 'https://www.hiphiphour.com/77ae13c817cbc332e855',
-    icon: '🚌',
+    //title: 'Descuento Flixbus',
+    //description: 'Descuentos especiales para estudiantes UC en viajes en bus.',
+    //link: 'https://www.hiphiphour.com/77ae13c817cbc332e855',
+    //icon: '🚌',
   },
   //{
-    title: 'Becas FEUC',
-    description: 'Becas de alimentación, materiales y apoyo económico.',
-    link: '/becas-feuc-cs',
-    icon: '💰',
+    //title: 'Becas FEUC',
+    //description: 'Becas de alimentación, materiales y apoyo económico.',
+    //link: '/becas-feuc-cs',
+    //icon: '💰',
   },
   //{
-    title: 'Descuentos culturales',
-    description: 'Acceso preferencial a eventos culturales y deportivos.',
-    link: '#',
-    icon: '🎭',
+    //title: 'Descuentos culturales',
+    //description: 'Acceso preferencial a eventos culturales y deportivos.',
+    //link: '#',
+    //icon: '🎭',
   },
   {
     title: 'Apoyo académico',
