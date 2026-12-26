@@ -96,8 +96,6 @@ export default function Home() {
   </div>
 </section>
 
-  </Link>
-</section>
       <section className="py-12">
         <div className="mb-6">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Beneficios FEUC</p>
