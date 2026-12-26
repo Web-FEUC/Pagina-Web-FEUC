@@ -51,27 +51,51 @@ export default function Home() {
         </div>
       </section>
       
-    <>
-     <section className="py-12">
-  <div className="mb-6 text-center">
-    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-      Equipo FEUC 2027
-    </p>
-    <h2 className="text-2xl font-semibold text-ink">
-      Conoce a nuestro equipo
-    </h2>
-  </div>
+    
+<section className="py-12">
+  <div className="grid gap-6 md:grid-cols-2">
+    <div className="min-w-0">
+      <div className="mb-6 text-center">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+          Equipo FEUC 2027
+        </p>
+        <h2 className="text-2xl font-semibold text-ink">
+          Conoce a nuestro equipo
+        </h2>
+      </div>
+      <Link
+        to="/directiva"
+        aria-label="Conoce al Equipo FEUC 2027. Ir a la página Directiva."
+        className="group block overflow-hidden rounded-3xl shadow-card transition hover:-translate-y-1 hover:shadow-xl"
+      >
+        <img
+          src="/assets/equipo_2027.png"
+          alt="Equipo FEUC 2027"
+          className="h-auto max-h-[620px] w-full object-cover"
+        />
+      </Link>
+    </div>
 
-  <Link
-    to="/directiva"
-    aria-label="Conoce al Equipo FEUC 2027. Ir a la página Directiva."
-    className="group block overflow-hidden rounded-3xl shadow-card transition hover:-translate-y-1 hover:shadow-xl"
-  >
-    <img
-      src="/assets/equipo_2027.png"
-      alt="Equipo FEUC 2027"
-      className="h-auto max-h-[620px] w-full object-cover"
-    />
+    <div className="flex min-h-[320px] flex-col items-center justify-center rounded-3xl bg-white p-8 text-center shadow-card">
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+        Representación estudiantil
+      </p>
+      <h2 className="mt-2 text-2xl font-semibold text-ink">
+        Conoce más representaciones
+      </h2>
+      <p className="mt-4 max-w-md text-sm text-slate-600">
+        Conoce a quienes representan a las distintas carreras y comunidades de nuestra universidad.
+      </p>
+      <Link
+        to="/representacion"
+        className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90"
+      >
+        Ver representaciones →
+      </Link>
+    </div>
+  </div>
+</section>
+
   </Link>
 </section>
       <section className="py-12">
