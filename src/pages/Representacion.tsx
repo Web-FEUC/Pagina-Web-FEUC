@@ -38,7 +38,7 @@ export default function Representacion() {
 
   return (
     <section className="py-12">
-      //<SubrepresentacionProposal />
+      //SubrepresentacionProposal />
 
       <div className="mt-14 border-t border-slate-200 pt-10">
         <div className="mb-8">
