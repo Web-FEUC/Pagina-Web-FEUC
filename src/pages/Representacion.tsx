@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import SubrepresentacionProposal from '../components/subrepresentacion/SubrepresentacionProposal'
+//import SubrepresentacionProposal from '../components/subrepresentacion/SubrepresentacionProposal'
 import { territories, movements, consejoEjecutivo } from '../data/constants'
 import { usePageMeta } from '../lib/usePageMeta'
 
@@ -8,7 +8,7 @@ export default function Representacion() {
 
   usePageMeta(
     'Representación y subrepresentación | FEUC',
-    'Territorios, consejerías y la propuesta de voto ponderado según matrícula territorial.',
+    'Territorios, consejerías y representación estudiantil en la UC.',
   )
 
   const toggleTerritory = (territoryName: string) => {
@@ -38,7 +38,7 @@ export default function Representacion() {
 
   return (
     <section className="py-12">
-      <SubrepresentacionProposal />
+      //<SubrepresentacionProposal />
 
       <div className="mt-14 border-t border-slate-200 pt-10">
         <div className="mb-8">
