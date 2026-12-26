@@ -84,7 +84,7 @@ export default function Home() {
         Conoce más representaciones
       </h2>
       <p className="mt-4 max-w-md text-sm text-slate-600">
-        Conoce a quienes representan a las distintas carreras y comunidades de nuestra universidad.
+        Conoce a quienes representan a las distintas carreras y territorios de nuestra universidad.
       </p>
       <Link
         to="/representacion"
