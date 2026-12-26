@@ -1,3 +1,4 @@
+
 import { Routes, Route } from 'react-router-dom'
 import ScrollToTop from './components/ScrollToTop'
 import Layout from './components/Layout'
@@ -23,6 +24,8 @@ import Programa from './pages/Programa'
 function App() {
   return (
     <Layout>
+      <ScrollToTop />
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/directiva" element={<Directiva />} />
@@ -44,10 +47,6 @@ function App() {
         <Route path="/privacidad" element={<Privacidad />} />
       </Routes>
     </Layout>
-    <BrowserRouter>
-  <ScrollToTop />
-  {/* El resto de tu aplicación */}
-</BrowserRouter>
   )
 }
 
