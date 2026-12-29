@@ -4,7 +4,7 @@ export default function ConsejeriaSuperior() {
   return (
     <section className="py-8 md:py-12">
       <div className="mb-6">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Consejería Superior FEUC 2026</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Consejería Superior FEUC 2027</p>
         <h2 className="text-xl md:text-2xl font-semibold text-ink">Consejería Superior</h2>
         <p className="text-sm text-slate-600">Representación en el Consejo Superior de la Universidad.</p>
       </div>
