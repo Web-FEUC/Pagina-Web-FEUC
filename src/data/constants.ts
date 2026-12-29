@@ -34,7 +34,7 @@ export const directiva = [
 ]
 
 export const coordinaciones = [ 
-  { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/cami_ortiz.JPG' }, // Foto pendiente
+  { name: 'Camila Ortíz', role: 'Coordinación General', area: '', photo: '/assets/cami_ortiz.jpg' }, // Foto pendiente
   { name: 'Gabriela Cabezas', role: 'Coordinación General', area: '', photo: '/assets/gabriela_cabezas2.jpg' },
   { name: 'Benjamín Urra', role: 'Coordinación General', area: '', photo: '/assets/benjamin_urra.jpg' },
   { name: 'Juanan Gutiérrez', role: 'Coordinación General', area: '', photo: '/assets/juan_gutierrez.jpg' },
