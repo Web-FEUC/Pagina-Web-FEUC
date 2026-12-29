@@ -18,6 +18,17 @@ export default function Archivo() {
 
   const selectedBoard = feucHistory[selectedBoardIndex]
 
+  const movementColors: Record<string, string> = {
+  'Movimiento Gremialista Independiente': 'bg-[#A68A72]',
+  'Democracia Cristiana Universitaria': 'bg-[#2563EB]',
+  'DCU': 'bg-[#2563EB]',
+  'Movimiento Gremial': 'bg-[#F97316]',
+  'MG': 'bg-[#F97316]',
+  'NAU': 'bg-[#16A34A]',
+  'Crecer': 'bg-[#DB6B9A]',
+  'SDD': 'bg-[#DC2626]',
+}
+  
   return (
     <section className="py-12">
       <div className="mb-6 flex items-center justify-between">
