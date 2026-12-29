@@ -16,14 +16,6 @@ export default function Archivo() {
     .map((board, index) => ({ board, index }))
     .filter(({ board }) => Math.floor(board.year / 10) * 10 === selectedDecade)
 
-  const movementImages: Record<string, string> = {
-  'Movimiento Gremial': '/public/assets/movimiento_gremial.jpg',
-  'Avanzar': '/public/assets/avanzar.jpg',
-  'NAU': '/public/assets/nau.jpg',
-  'Crecer': '/public/assets/.png',
-  'SDD': '/public/assets/solidaridad.jpg',
-}
-
   const selectedBoard = feucHistory[selectedBoardIndex]
 
   return (
