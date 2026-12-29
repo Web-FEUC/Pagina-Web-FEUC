@@ -18,17 +18,6 @@ export default function Archivo() {
 
   const selectedBoard = feucHistory[selectedBoardIndex]
 
-  const movementColors: Record<string, string> = {
-  'Movimiento Gremialista Independiente': 'bg-[#A68A72]',
-  'Democracia Cristiana Universitaria': 'bg-[#2563EB]',
-  'DCU': 'bg-[#2563EB]',
-  'Movimiento Gremial': 'bg-[#F97316]',
-  'MG': 'bg-[#F97316]',
-  'NAU': 'bg-[#16A34A]',
-  'Crecer': 'bg-[#DB6B9A]',
-  'SDD': 'bg-[#DC2626]',
-}
-  
   return (
     <section className="py-12">
       <div className="mb-6 flex items-center justify-between">
@@ -213,19 +202,21 @@ export default function Archivo() {
         {/* Ficha de la directiva seleccionada */}
         {selectedBoard && (
           <div className="overflow-hidden rounded-2xl bg-white shadow-card">
-            <div className={`${movementColors[selectedBoard.movement ?? ''] ?? 'bg-primary'} p-6 text-white sm:p-8`}>
-  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
-    Directiva FEUC
-  </p>
-  <div className="mt-2 flex flex-wrap items-end justify-between gap-3">
-    <div>
-      <h3 className="text-4xl font-bold">{selectedBoard.year}</h3>
-    </div>
-    <span className="rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm font-medium">
-      {selectedBoard.movement ?? 'Sin movimiento registrado'}
-    </span>
-  </div>
-</div>
+            <div className="bg-primary p-6 text-white sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
+                Directiva FEUC
+              </p>
+              <div className="mt-2 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <h3 className="text-4xl font-bold">
+                    {selectedBoard.year}
+                  </h3>
+                  {selectedBoard.note && (
+                    <p className="mt-1 text-sm text-white/80">
+                      Directiva {selectedBoard.note.toLowerCase()}
+                    </p>
+                  )}
+                </div>
                 {selectedBoard.movement && (
                   <span className="rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm font-medium">
                     {selectedBoard.movement}
