@@ -942,16 +942,4 @@ export const feucHistory: FeucBoard[] = [
       { role: 'Segundo secretario ejecutivo', name: 'Ethiel Barrientos' },
     ],
   },
-  {
-    year: 2027,
-    movement: 'NAU',
-    members: [
-      { role: 'Presidenta', name: 'Florencia Yáñez' },
-      { role: 'Primer vicepresidenta', name: 'Valentina Gaete' },
-      { role: 'Segundo vicepresidente', name: 'Javier Castro' },
-      { role: 'Secretaría general', name: 'Diego Inostroza' },
-      { role: 'Primera secretaría ejecutiva', name: 'María Ignacia Serrano' },
-      { role: 'Segunda secretaría ejecutiva', name: 'Martina Atala' },
-    ],
-  },
 ]
